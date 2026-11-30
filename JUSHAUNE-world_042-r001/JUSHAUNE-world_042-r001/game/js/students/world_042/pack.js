@@ -75,6 +75,7 @@ registerStudentPack({
     "mission": {
       "speaker": "town Mechanic",
       "lines": [
+        "welcome to tha game hope yhu have fun playing this game",
         "Hold F to fire. Aim with I/up, J/left, K/down, L/right; combine for diagonals.",
         "Without aim keys you shoot where you face. Move with WASD or arrows.",
         "Walk around cover; this mode has no jumping.",
